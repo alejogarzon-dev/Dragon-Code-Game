@@ -1,0 +1,35 @@
+package Nivel2;
+
+import java.util.Scanner;
+
+public class BugDecisiones {
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Escribe tu clase (guerrero/mago): ");
+        String clase = sc.nextLine();
+
+        System.out.print("Nivel: ");
+        int nivel = sc.nextInt();
+
+        if (clase.equals("guerrero")){
+            System.out.println("Tienes armadura pesada");
+        }
+        if (10 <= nivel){
+            System.out.println("Puedes usar magia avanzada");
+        }
+
+        switch (nivel){
+            case 1:
+                System.out.println("Novato");
+                break;
+            case 2:
+                System.out.println("Aprendiz");
+                break;
+            case 3:
+                System.out.println("Veterano");
+                break;
+        }
+        sc.close();
+    }
+}
